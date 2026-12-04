@@ -868,6 +868,40 @@ button.project-collection {
   transform: translateY(-2px);
 }
 
+.resume-section { position: relative; overflow: hidden; }
+.resume-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 400px);
+  align-items: center;
+  gap: 64px;
+  padding: 44px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(255,255,255,.04), rgba(228,63,90,.045));
+}
+.resume-copy > p:not(.eyebrow) { max-width: 610px; color: var(--muted); line-height: 1.75; }
+.resume-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.resume-meta span {
+  padding: 7px 10px;
+  border: 1px solid rgba(96,129,174,.28);
+  border-radius: 999px;
+  color: rgba(240,244,255,.65);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.resume-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.resume-preview {
+  margin: 0;
+  padding: 11px;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 24px 60px rgba(0,0,0,.34);
+  transform: rotate(1deg);
+}
+.resume-preview img { display: block; width: 100%; border-radius: 3px; }
+
 .contact-grid {
   display: grid;
   grid-template-columns: 1.08fr .92fr;
@@ -1161,6 +1195,8 @@ footer { border-top: 1px solid var(--line); }
   .featured-card { display: grid; grid-template-columns: .8fr 1.2fr; }
   .featured-image { height: 100%; }
   .featured-content > p, .featured-content h3 { min-height: 0; }
+  .resume-card { grid-template-columns: 1fr; gap: 38px; }
+  .resume-preview { width: min(100%, 420px); }
 }
 
 @media (max-width: 680px) {
@@ -1209,6 +1245,9 @@ footer { border-top: 1px solid var(--line); }
   .featured-card-wide { grid-column: auto; }
   .featured-card-wide .featured-image { min-height: 0; }
   .featured-image { height: 180px; }
+  .resume-card { padding: 24px; }
+  .resume-actions { flex-direction: column; }
+  .resume-actions .button { width: 100%; }
   .contact-form { padding: 22px; }
   .contact-links a, .contact-links > div { grid-template-columns: 1fr; gap: 4px; }
   .contact-links strong { overflow-wrap: anywhere; }
