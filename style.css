@@ -834,6 +834,9 @@ button.project-collection {
 .featured-heading span { height: 1px; flex: 1; background: var(--line); }
 .featured-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .featured-card { overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: rgba(10,17,38,.28); }
+.featured-card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: .8fr 1.2fr; }
+.featured-card-wide .featured-image { height: 100%; min-height: 310px; background: #dbe9ec; }
+.featured-card-wide .featured-image img { object-fit: contain; filter: saturate(.75); }
 .featured-image { height: 150px; overflow: hidden; }
 .featured-image img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.55); transition: transform 500ms ease, filter 300ms ease; }
 .featured-card:hover .featured-image img { transform: scale(1.05); filter: saturate(.9); }
@@ -1203,6 +1206,8 @@ footer { border-top: 1px solid var(--line); }
   .education-grid, .skill-grid { grid-template-columns: 1fr; }
   .skill-card { min-height: 230px; }
   .featured-card { display: block; }
+  .featured-card-wide { grid-column: auto; }
+  .featured-card-wide .featured-image { min-height: 0; }
   .featured-image { height: 180px; }
   .contact-form { padding: 22px; }
   .contact-links a, .contact-links > div { grid-template-columns: 1fr; gap: 4px; }
